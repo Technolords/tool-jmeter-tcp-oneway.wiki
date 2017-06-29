@@ -4,7 +4,7 @@ Back to [home](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki)
 
 #### Index
 - [Introduction](Research#introduction)
-- Extension
+- [Extension](Research#extension)
 - [References](Research#references)
 
 ## Introduction
