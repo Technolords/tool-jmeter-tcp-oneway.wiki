@@ -8,7 +8,8 @@ Back to [home](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki)
 - [References](Research#references)
 
 ## Introduction
-This page describes the research done.
+This page describes the research done, in order to come to a solution. From functional point of view
+we want to send data only, and trick JMeter to ignore reads (from a socket).
 
 ## Extension
 The idea is to extend from the `AbstractTCPClient` and ignore the reading part. In addition, the package
