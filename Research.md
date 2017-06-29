@@ -23,3 +23,4 @@ The following references are noteworthy, ordered by alphabet:
 URL | Description
 ----|------------
 [Apache](https://jmeter.apache.org/api/) | Apache: Jmeter Java doc
+[Github](https://github.com/apache/jmeter) | Github: mirror of apache's JMeter code repository
