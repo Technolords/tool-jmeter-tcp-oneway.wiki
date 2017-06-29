@@ -4,10 +4,17 @@ Back to [home](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki)
 
 #### Index
 - [Introduction](Research#introduction)
+- Extension
 - [References](Research#references)
 
 ## Introduction
 This page describes the research done.
+
+## Extension
+The idea is to extend from the `AbstractTCPClient` and ignore the reading part. In addition, the package
+(namespace) will be kept the same so the configuration will not become more complicated in the GUI. Lastly,
+the idea is to generate a small Jar and put this in the lib folder of JMeter so the custom class will be
+picked up.
 
 ## References
 The following references are noteworthy, ordered by alphabet:
