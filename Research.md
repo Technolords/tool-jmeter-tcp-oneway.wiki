@@ -17,6 +17,8 @@ The idea is to extend from the `AbstractTCPClient` and ignore the reading part. 
 the idea is to generate a small Jar and put this in the lib folder of JMeter so the custom class will be
 picked up.
 
+See also: https://github.com/apache/jmeter/tree/trunk/src/protocol/tcp/org/apache/jmeter/protocol/tcp/sampler
+
 ## References
 The following references are noteworthy, ordered by alphabet:
 
