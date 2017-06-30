@@ -13,4 +13,5 @@ The table below provides some short cut links (sorted by alphabet).
 
 Reference | Remarks
 ----------|--------
-[Installation](Installation) | The installation procedure
+[Configuration](Configuration) | The configuration of the TCP sampler
+[Installation](Installation) | The installation procedure of the TCP sampler
