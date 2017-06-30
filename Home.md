@@ -2,7 +2,7 @@
 
 #### Index
 - [Introduction](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki#introduction)
-- References
+- [References](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki#references)
 
 ## Introduction
 The TCP sampler is a custom library intended to be used by the JMeter tool. It is as easy to drop the jar file
