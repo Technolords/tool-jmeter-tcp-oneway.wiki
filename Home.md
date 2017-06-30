@@ -15,3 +15,4 @@ Reference | Remarks
 ----------|--------
 [Configuration](Configuration) | The configuration of the TCP sampler
 [Installation](Installation) | The installation procedure of the TCP sampler
+[Research](Research) | The research done
