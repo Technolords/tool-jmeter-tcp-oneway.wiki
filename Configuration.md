@@ -3,7 +3,7 @@ Back to [home](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki)
 # Configuration
 
 #### Index
-- Introduction
+- [Introduction](Configuration#introduction)
 - Use case: custom tcp sampler
 
 ## Introduction
