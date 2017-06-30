@@ -19,6 +19,18 @@ picked up.
 
 See also: https://github.com/apache/jmeter/tree/trunk/src/protocol/tcp/org/apache/jmeter/protocol/tcp/sampler
 
+The solution is much simpler after further investigation. The same can be achieved by extending from
+the `TCPClientImpl` class and overwrite the write method. This method does not read from socket and simply
+returns an empty String. Like:
+
+```java
+@Override
+public String read(InputStream inputStream) throws ReadException {
+    LOGGER.debug("Read called...");
+    return "";
+}
+```
+
 ## References
 The following references are noteworthy, ordered by alphabet:
 
