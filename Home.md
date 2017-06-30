@@ -1,7 +1,7 @@
 # TCP sampler oneway
 
 #### Index
-- Introduction
+- [Introduction](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki#introduction)
 - References
 
 ## Introduction
