@@ -4,7 +4,7 @@ Back to [home](https://github.com/Technolords/tool-jmeter-tcp-oneway/wiki)
 
 #### Index
 - [Introduction](Installation#introduction)
-- Installation
+- [Installation](Installation#installation-1)
 
 ## Introduction
 This page describes the installation procedure of the custom tcp sampler.
